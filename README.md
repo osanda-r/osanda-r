@@ -21,15 +21,6 @@
 - Advanced UI/UX Design
 
 
-
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://github.com/osanda-r">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=osanda-r&cache_seconds=7200&layout=compact&theme=nightowl&border_radius=10" alt="osanda-r's GitHub Stats" />
-  </a>
-</p>
-
-
 ## 🛠️ Languages & Tools
 
 <h3 align="center">Programming Languages</h3>
