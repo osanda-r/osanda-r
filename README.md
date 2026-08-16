@@ -9,8 +9,8 @@
 </p>
 
 ## 📌 About Me
-- I'm a Software Engineer with a strong foundation in both frontend and backend development, currently evolving toward an AI Engineering path.
-- I work with technologies like React, Vue, Python, and Java, and have hands-on experience building scalable applications using Firebase and MongoDB. My approach to development goes beyond just writing code - I focus on creating intuitive, user-centered solutions by applying UI/UX design and Design Thinking principles.
+- I’m a Software Engineering undergraduate with professional internship experience and hands-on experience building web, mobile, AI/ML, and IoT applications.
+- I work with technologies like React.js, Next.js, Python, and Java, and have hands-on experience building scalable applications using Firebase and MongoDB. My approach to development goes beyond just writing code - I focus on creating intuitive, user-centered solutions by applying UI/UX design and Design Thinking principles.
 
 
 ## 🧠 My Focus Areas
@@ -19,6 +19,7 @@
 - Data Science & Data Structures
 - Internet of Things (IoT)
 - Advanced UI/UX Design
+- Microservices
 
 
 ## 🛠️ Languages & Tools
