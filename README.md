@@ -15,6 +15,7 @@
 
 ## 🧠 My Focus Areas
 - Artificial Intelligence & Machine Learning
+- DevOps & CI/CD
 - Software Development
 - Data Science & Data Structures
 - Internet of Things (IoT)
